@@ -56,11 +56,14 @@ make stop
 
 ### 配置 API Key
 
-1. 访问 http://localhost:3000
-2. 点击右上角 ⚙️ 设置图标
-3. 选择 "API Keys"
-4. 输入你的 API Key
-5. 选择默认模型
+在本地 Agent Canvas 中，API Key 跟随模型配置。以自备密钥接入兼容 OpenAI 的服务为例：
+
+1. 打开 `/agents`，编辑要使用的智能体。在 **LLM profile** 中点击 **Add LLM Profile**，给配置起个名字。
+2. 选择 **API key**。如果要直接填写密钥和地址，将 **Provider connection** 设为 **None**（如果有此选项）。选中已有连接时，这两项由连接提供。
+3. 在 **Advanced** 中填写 **Base URL** 和模型名。模型名用 `openai/` 加服务商提供的完整模型 ID。例如，使用 GreenPT 的 `https://api.greenpt.ai/v1` 时，可填 `openai/glm-5.4` 或 `openai/deepseek-v4.1-flash-1214`。
+4. 核对地址后输入该服务的密钥。**保存时会发送一次验证请求，可能产生费用。** 保存配置后，确认智能体已选中它，再保存智能体并新建对话。
+
+> 换模型后请求发错了地址？在 **Basic** 中更改模型会移除原有的自定义地址。请在 **Advanced** 中切换模型并复核地址，或为每个模型单独保存一份配置。
 
 ---
 

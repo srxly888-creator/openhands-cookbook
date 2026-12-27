@@ -101,7 +101,7 @@ echo "ANTHROPIC_API_KEY=sk-ant-xxx" > ~/.openhands.env
 ```
 
 **方式三：GUI 设置**
-访问 http://localhost:3000 → Settings → API Keys
+在本地 Agent Canvas 的 `/agents` 页面编辑智能体，选择 **LLM profile** → **Add LLM Profile**。详见[配置 API Key](cookbook/gui-quickstart.md#配置-api-key)。
 
 ---
 
